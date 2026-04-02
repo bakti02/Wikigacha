@@ -1,0 +1,1 @@
+export function FilterBar({ rarity, onChange }) { return <select value={rarity} onChange={(e)=>onChange(e.target.value)}><option value=''>All</option><option value='R'>R+</option><option value='LR'>LR</option></select>; }
